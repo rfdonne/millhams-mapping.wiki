@@ -1,5 +1,5 @@
 # Purpose
-The purpose of the project is to create and maintain a mapping of an archaeological investigation at Little Millhams, Christchurch Dorset UK, with the aim of finding the site of the lost Port Mill.  The mapping aims to provide a plan of the site, including topographical data; plans of the excavation including plan-view images; associated pit-sections, finds analysis by geographical distribution. 
+The purpose of the project is to create and maintain a mapping of an archaeological investigation at Little Millhams, Christchurch Dorset UK; the aim of the archaeological project is to find the site of the so-called Port Mill.  The mapping aims to provide a plan of the site, including topographical data; plans of the excavation including plan-view images; associated pit-sections, finds analysis by geographical distribution. 
 
 # Software Support
 The mapping project is based around open-source GIS software known as QGIS. The version in use is QGIS 2.8.1 (Wien).
