@@ -21,6 +21,12 @@ The distribution of various sorts of finds, such as medieval pottery sherds, are
 ### Results of geophysical surveys
 The results of geophysical surveys, such as ground-penetrating radar (GPR) or resistivity measurement are usually presented as a plan view of the survey grid with the survey results/ geophysical anomalies represented as a colour scale.  These are geo-referenced to the plan using site reference marks.
 
+### Elevation Representation
+A colour-coded raster can be used to represent ground elevation, derived from specific or interpolated spot elevation data.
+
+### Hillshade
+A hillshade raster can be derived from elevation data and used in conjunction with the elevation representation raster as an aid to visualize the topography.  Hillshade is a grey-scale raster aiming to show the shadows cast by the topographical features when illuminated from a specific direction
+
 ## Vector Data
 ### Location of Excavations
 The location of the pits are represented by ESRI shapefiles, showing polygonal shapes (features) representing the position of each trench. Each feature may have attributes associated with it to enable further processing and analysis.
@@ -33,5 +39,8 @@ The site levels are shown as a point-data shapefile derived from a spreadsheet o
 
 ## Contouring
 QGIS provides a number of options to produce contouring from the levels data, some more successful than others, and these contours are produced as vector line shapefiles.
+
+## External Documents
+Mapped features can be linked to external documents which are stored with the project.  External documents represent text or image data which record aspects of the archaeological project which are not representable by plan-view mapping data.  They could comprise , for example, representations of the vertical end-sections of each individual pit.  In general, external documents will be in pdf format, this being the most flexible and universal format for representing text or image data.
 
 
