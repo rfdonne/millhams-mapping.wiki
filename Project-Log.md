@@ -50,15 +50,15 @@ This script obtains the path to the folder containing the QGIS project and conca
 
 `# Determine the OS we're running on and open the file to be displayed`
 `if sys.platform == "linux" or sys.platform == "linux2":`
-    `import subprocess`
-     `# Convert the backslashes to slashes`
-    `path = path.replace('\\', '/')`
-    `opener = "xdg-open"`
-    `subprocess.call([opener, path])`
+`    import subprocess`
+`    # Convert the backslashes to slashes`
+`    path = path.replace('\\', '/')`
+`    opener = "xdg-open"`
+`    subprocess.call([opener, path])`
 `elif sys.platform == "win32":`
-    `from os import`
+`    from os import`
 `startfile`
     `startfile(path)`
 `else:`
-    `# Can put OSX specific code here`
-    `None`
+`    # Can put OSX specific code here`
+`    None`
