@@ -33,7 +33,7 @@ This was achieved via the 'Properties>Actions' menu of the 'Pits' layer after fi
 
 This script obtains the path to the folder containing the QGIS project and concatenates this with the remainder of the path defined to the document in the sub-folder.  It has been tested to work with both Windows and Linux.
 
-> 
+
 # Import the required libraries
 import sys
 from os.path import abspath, dirname, join
