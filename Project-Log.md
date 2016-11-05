@@ -29,8 +29,38 @@ Each trial pit in the total excavation has a quantity of external data associate
 
 This was achieved via the 'Properties>Actions' menu of the 'Pits' layer after first setting up a text attribute field in the 'Pits' layer which defines the path to to file where the appropriate external document is stored.  In the first instance, links were created to pdf files intended to show the N-, S-, E- and W-facing sections of the individual test pits.  To maintain project portability, the external documents are stored within the 'AssociatedDocs' sub-folder of the main project folder, 'Millhams_QGIS'. An issue which became apparent was that QGIS creates absolute paths to files linked by the 'Open' action type, so that the link no longer worked when the project file was shared with other team members via Dropbox.  The issue was solved by setting up the action type as 'Python' and inserting the following Python code into the action statement:
 
+```python
+# Import the required libraries
+import sys
+from os.path import abspath, dirname, join
 
+# Get an instance of the project object
+proj = QgsProject.instance()
 
-This script obtains the path to the folder containing the QGIS project and concatenates this with the remainder of the path defined to the document in the sub-folder.  It has been tested to work with both Windows and Linux.
+# Get the name of the project file
+urfile = str(proj.fileName())
+
+# Build the absolute path to the file to be displayed
+path = join(abspath(dirname(urfile)), "[% "Section_W" %]")
+
+# Determine the OS we're running on and open the file to be displayed
+if sys.platform == "linux" or sys.platform == "linux2":
+    import subprocess
+     # Convert the backslashes to slashes
+    path = path.replace('\\', '/')
+    opener = "xdg-open"
+    subprocess.call([opener, path])
+elif sys.platform == "win32":
+    from os import startfile
+    from os.path import abspath, dirname, join
+    proj = QgsProject.instance()
+    urfile = str(proj.fileName())
+    startfile(path)
+else:
+    # OS X
+    None
+```
+
+This script obtains the path to the folder containing the QGIS project and concatenates this with the remainder of the path defined to the document in the sub-folder.  It has been tested to work with both Windows and Linux.  "Section_W" in the script refers to the attribute storing the path to the document showing the west-facing section of the excavation; it should be replaced with other attribute names as appropriate.
 
 
