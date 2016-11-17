@@ -40,6 +40,9 @@ The site levels are shown as a point-data shapefile derived from a spreadsheet o
 ## Contouring
 QGIS provides a number of options to produce contouring from the levels data, some more successful than others, and these contours are produced as vector line shapefiles.
 
+## Non-geometric Data
+QGIS provides the option to join non-geometric data, such as the density of particular categories of finds across the site, to the particular areas/ excavations where the finds were discovered.  From this various pictorial raster representations can be derived to allow a visual interpretation of the hot spots for finds discovery.
+
 ## External Documents
 Mapped features can be linked to external documents which are stored with the project.  External documents represent text or image data which record aspects of the archaeological project which are not representable by plan-view mapping data.  They could comprise , for example, representations of the vertical end-sections of each individual pit.  In general, external documents will be in pdf format, this being the most flexible and universal format for representing text or image data.
 
